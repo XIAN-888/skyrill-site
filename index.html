@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fafaf4">
+<meta name="referrer" content="no-referrer">
+<title>Skyrill · Support</title>
+<style>
+*{box-sizing:border-box}
+html{color:#183c44;background:#fafaf4;font:100%/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{margin:0;overflow-wrap:anywhere}
+nav,main{width:min(89%,65rem);margin:auto}
+nav,.links,footer{display:flex;align-items:center;justify-content:space-between;gap:.45rem 1.2rem;flex-wrap:wrap}
+nav{padding:1.15rem 0}
+a{color:#09625a;text-decoration-thickness:.07em;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.13em}
+:focus-visible{outline:3px solid #b75129;outline-offset:.25rem}
+#home{color:#143f48;text-decoration:none;display:flex;align-items:center;gap:.4rem;font:italic 2rem/1 Georgia,serif;letter-spacing:-.045em}
+select{font:inherit;cursor:pointer;font-size:1rem;max-width:52%;min-height:44px;color:#173f46;background-color:#fafaf4;border:1px solid #97b0aa;border-radius:1.4rem;padding:.5rem .85rem}
+header{background:#4381c9;position:relative;overflow:hidden;isolation:isolate}
+header svg{width:100%;height:auto;display:block}
+main{display:grid;grid-template-columns:36% 1fr;gap:7%;align-items:start;margin-top:clamp(2rem,4vw,4rem)}
+h1{font:normal clamp(2.35rem,4.5vw,3.7rem)/1.02 Georgia,serif;letter-spacing:-.035em;margin:0;text-wrap:balance;hyphens:auto}
+#meta{font-size:1rem;color:#49606a;line-height:1.62;margin:.96rem 0}
+.links{justify-content:start}
+.links a{font-weight:600;display:block;padding:.68rem 0}
+aside{padding-bottom:1.8rem}
+article{border-top:1px solid #becdc6}
+section,details{border-bottom:1px solid #c7d5cd}
+summary,h2{font-size:clamp(1.06rem,1.65vw,1.24rem);font-weight:590;letter-spacing:-.015em;margin:0;line-height:1.42}
+summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;list-style:none;padding:1.08rem 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.44rem;color:#0a6760;line-height:1}
+details[open] summary::after{content:"−"}
+section{padding-top:1.25rem}
+h2{padding-bottom:.65rem}
+article p{margin:0 0 1.22rem;font-size:1.03rem;line-height:1.69;color:#35545a}
+footer{grid-column:1/-1;padding:1.4rem 0 2.25rem;color:#49606a}
+footer a{font-weight:500}
+:lang(ko){word-break:keep-all}
+:is(:lang(zh),:lang(ja),:lang(ko)) h1{font-family:inherit;font-weight:500;font-size:clamp(1.85rem,4vw,2.9rem);line-height:1.18}
+@media(min-width:1441px){
+header svg{max-width:1440px;margin:auto}
+header{background:linear-gradient(#4381c9,#8ac7e5 56%,#ffe4af)}
+header:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fafaf4 calc(50% - 720px),transparent calc(50% - 575px),transparent calc(50% + 575px),#fafaf4 calc(50% + 720px))}
+}
+@media(max-width:800px){
+main{display:block;max-width:37rem;margin-top:1.7rem}nav{padding:.78rem 0}
+#home{font-size:1.85rem}#meta{margin:.6rem 0 .4rem}.links{gap:.05rem 1.5rem}
+header svg{width:max(100%,648px);position:relative;left:50%;transform:translateX(-50%)}
+aside{padding:0 0 .6rem}summary{padding:1rem 0}footer{padding-top:1.6rem}
+}
+@media(max-width:360px){select{max-width:54%;padding:.5rem .35rem}#home{font-size:1.65rem;gap:.2rem}#home svg{width:27px}.links{gap:.08rem .95rem}}
+</style>
+</head>
+<body>
+<nav><a id="home" href="./"><svg width="36" height="36" viewBox="0 0 42 42" fill="none" aria-hidden="true"><path d="M1 10Q6 14 17 12Q24 10 34 1Q31 16 36 21Q28 18 19 25L11 36Q13 23 1 10" fill="#277b79"/><path d="M5 13Q16 23 36 21Q24 20 11 36Q19 29 17 39Q13 32 5 13" fill="#63a997"/><path d="M25 18Q30 21 34 22T42 30" stroke="#246364" stroke-width="1.65"/><path d="M13 14l3 1m4-2l2-1m4-2l2-1" stroke="#fff5ac" stroke-width="1.6" stroke-linecap="round"/></svg>Skyrill</a><select id="picker" aria-label="Language"><option value="en" lang="en">English</option><option value="zh-Hans" lang="zh-Hans">简体中文</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option></select></nav>
+<header><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 310" width="1160" height="310" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#4381C9"/><stop offset=".56" stop-color="#8AC7E5"/><stop offset="1" stop-color="#FFE4AF"/></linearGradient>
+<linearGradient id="c" x2=".08" y2="1"><stop stop-color="#FFFCE8"/><stop offset=".3" stop-color="#FEF7E3"/><stop offset=".89" stop-color="#BED6EE"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#83ACC5"/><stop offset="1" stop-color="#BCDBE3"/></linearGradient>
+<linearGradient id="green" x2=".1" y2="1"><stop stop-color="#D6D776"/><stop offset=".48" stop-color="#8AB263"/><stop offset="1" stop-color="#347457"/></linearGradient>
+<linearGradient id="shell" x2="1" y2="0"><stop stop-color="#FFF6C8"/><stop offset=".39" stop-color="#FFFCEB"/><stop offset=".65" stop-color="#CEE1E6"/><stop offset=".94" stop-color="#8DAABC"/></linearGradient>
+<linearGradient id="ray" x1=".2" x2=".49" y2="1"><stop stop-color="#FFF3C4"/><stop offset=".55" stop-color="#D7FEFB"/><stop offset="1" stop-color="#77BDC8"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#FFF7C1" stop-opacity=".98"/><stop offset=".36" stop-color="#FFC873" stop-opacity=".4"/><stop offset="1" stop-color="#FFF9D2" stop-opacity="0"/></radialGradient>
+<path id="cloud" d="M0 106Q4 86 28 90Q20 67 55 62Q74 32 97 48Q106 28 120 31Q114 13 136 10Q167-15 206 13Q236-3 245 57Q263 48 273 64Q283 71 279 82Q304 70 322 93Q362 82 385 111L364 161H23Z"/>
+<g id="spruce"><path d="M0 0L-8 20L-4 18L-13 38L-6 34L-15 52L17 50L8 33L13 35L4 17L9 21Z" fill="#316451"/><path d="M0 0L-8 20L-4 18L-13 38L-6 34L-15 52L-2 47Z" fill="#549263"/></g>
+<path id="bird" d="M0 0Q5 0 8 4Q11 0 16 0Q10 2 8 6Q5 2 0 0" fill="#335579"/>
+</defs>
+<path d="M0 0H1160V310H0Z" fill="url(#sky)"/>
+<path fill="#D8F5FF" opacity=".28" d="M-20 98Q190 85 348 115Q254 93 -4 77M803 71Q1050 31 1090 0H1084Q1030 31 803 71M410 92L298 65L356 83M80 4L293 87L239 77"/>
+<circle cx="420" cy="142" r="127" fill="url(#halo)"/>
+<circle cx="420" cy="142" r="24" fill="#FFFCDC"/>
+<g fill="url(#c)"><use href="#cloud" transform="translate(659 57) scale(.58 .99)"/><use href="#cloud" transform="translate(950 23) scale(1.17 1.32)"/><use href="#cloud" transform="translate(194 135) scale(.6 .56)"/><use href="#cloud" transform="translate(-132 44) scale(1.05 1.05)"/></g>
+<path d="M0 195L93 180L162 192L240 165L255 170L269 169L303 188L359 186L389 207L413 203L443 207L530 186L554 194L592 187L645 163L705 178L762 183L849 183L884 159L935 175L989 153L1026 146L1086 171L1160 147V310H0Z" fill="url(#sea)"/>
+<g fill="url(#c)"><use href="#cloud" transform="translate(-124 137) scale(1.2 .96)"/><use href="#cloud" transform="translate(285 196) scale(.59 .57)"/><use href="#cloud" transform="translate(465 190) scale(.57 .52)"/><use href="#cloud" transform="translate(836 130) scale(1.03 .97)"/></g>
+<g transform="translate(487 48) rotate(-8)">
+<path d="M46 32Q36 26 29-4Q27 20 5 30Q-12 34-15 29Q-12 37-8 39Q-11 43-18 42Q-13 49 5 49Q23 64 29 90Q31 61 53 40Q66 40 83 33Z" fill="#1F6687"/>
+<path d="M53 36Q99 24 135 46T206 46" fill="none" stroke="#FFECB1" stroke-width="1.8"/>
+<path d="M53 36Q99 25 135 47T206 46" fill="none" stroke="#397391" stroke-width=".8"/>
+<path d="M44 33Q32 30 29-4Q37 26 70 35Q56 39 48 39Q32 56 29 90Q22 72 18 63Q13 51 5 49Q-16 48-18 42Q10 34 44 33" fill="url(#ray)"/>
+<path d="M48 39Q32 56 29 90Q30 58 40 48Q19 53 4 48Q30 48 48 39" fill="#FFF4BE"/>
+<path d="M-2 39Q28 30 48 37" stroke="#FFF8C7" fill="none"/>
+<circle cx="1" cy="36" r="1.35" fill="#213F54"/>
+<g fill="#FFF3BD"><circle cx="22" cy="23" r="1.5"/><circle cx="29" cy="20" r="1.1"/><circle cx="25" cy="30" r="1.6"/></g>
+</g>
+<use href="#bird" x="372" y="89"/><use href="#bird" transform="translate(352 101) scale(.71)"/><use href="#bird" transform="translate(387 104) scale(.58)"/>
+<path d="M0 297Q220 282 336 271Q459 274 524 242L574 217L633 207L710 218Q843 220 974 252Q1033 249 1160 209V312H0" fill="url(#green)"/>
+<g transform="translate(603 91)">
+<path fill="url(#shell)" d="M-12 34H12L21 124Q0 131-21 122Z"/>
+<path d="M-18 33H18L13 39H-12Z" fill="#516578"/>
+<rect x="-13" y="19" width="26" height="14" fill="#FFE8A5"/>
+<path d="M-13 33V19M-5 33V19M4 33V19M13 33V19M-19 33V27H19V33M-19 33H19M0 9V-2" fill="none" stroke="#30485C" stroke-width="1.7"/>
+<path d="M-15 19Q-10 7 0 6Q10 7 15 19" fill="#C3502F"/><path d="M0 6Q10 7 15 19H1Z" fill="#902F27"/>
+<path d="M-2 75V65Q0 59 3 65V75M-8 118V98Q-2 91 4 98V118" fill="#244660"/>
+<path d="M-19 119Q0 124 21 119" fill="none" stroke="#B19B87" stroke-width="6"/>
+</g>
+<g transform="translate(683 194)">
+<path d="M-27 0V36H31V0L5-17Z" fill="#FFEFCC"/>
+<path d="M0 0H31V36H0Z" fill="#D3D4BE"/>
+<path d="M-36 1L-14-21H20L42 1H-2L-14-15L-29 1Z" fill="#CC5F35"/><path d="M-12-21L20-21L42 1H3Z" fill="#AD4D3B"/>
+<path d="M-18 36V15H-8V36M7 22V11H13V22M19 22V11H25V22" fill="#3B5562"/>
+</g>
+<use href="#spruce" x="746" y="177"/><use href="#spruce" x="721" y="187"/><use href="#spruce" transform="translate(786 195) scale(.74)"/><use href="#spruce" x="875" y="174"/><use href="#spruce" x="864" y="192"/>
+<path d="M0 274Q241 244 337 279Q384 280 488 257Q573 215 687 225Q800 234 903 197L975 209Q1028 186 1160 171V313H0" fill="url(#green)"/>
+<path d="M606 221C596 238 697 248 577 267Q501 287 530 310H446Q438 279 566 261C689 246 572 238 606 221" fill="#FAE0A7"/>
+<g stroke="#664D3A" stroke-width="4" fill="none"><path d="M706 258V222M749 250V215M794 243V199M853 232V192M706 230L749 222L794 208L855 199M706 247L749 239L794 223L855 214"/></g>
+<path d="M0 238Q215 228 386 310H0M1160 218Q921 194 598 310H1160" fill="#4B8259"/>
+<path fill="#fff9db" d="M298 299a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M369 308a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M322 301a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M889 271a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M176 277a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M1008 234a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M757 291a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M854 269a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M731 267a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M828 306a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M848 303a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M405 305a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M945 262a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M206 273a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M1039 255a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M155 277a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M807 274a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M94 272a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M991 253a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M1034 231a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M910 283a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M891 273a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M802 308a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0"/><path fill="#ffffff" d="M682 305a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M288 284a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M899 265a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M236 295a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M425 308a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M731 290a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M701 306a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M883 301a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M887 256a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M103 281a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M57 283a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M1033 271a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M805 267a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M1150 245a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M730 268a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M1088 247a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M909 294a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M878 274a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M1033 239a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M729 309a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0"/><path fill="#ffd676" d="M1021 243a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M796 270a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M1123 244a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M1049 236a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M896 288a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M79 282a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M858 300a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M973 274a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M712 281a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M148 278a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M973 292a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M1062 274a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M1069 250a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M962 289a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M951 242a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M776 256a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M1061 264a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M268 284a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M1101 259a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M12 252a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M892 287a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0"/><path fill="#F8AE98" d="M346 309a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M1069 230a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M1049 267a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M131 273a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M1080 242a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M123 265a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M742 291a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M1020 285a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M263 305a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M1053 230a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M982 276a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M1112 234a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M774 297a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M1117 257a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M130 266a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M1081 260a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M860 255a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M83 280a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M1018 263a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0"/><path fill="#ffe18c" d="M991 245a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M1026 249a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M723 280a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M787 307a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M819 291a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M717 269a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M859 270a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M819 300a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M1005 239a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M26 264a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0M684 275a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M885 249a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M971 267a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M754 269a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M710 293a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M73 281a2.1 1.8 0 1 0 4.2 0a2.1 1.8 0 1 0 -4.2 0M365 304a3.8 3.2 0 1 0 7.6 0a3.8 3.2 0 1 0 -7.6 0M13 261a1.4 1.2 0 1 0 2.8 0a1.4 1.2 0 1 0 -2.8 0M296 288a2.6 2.2 0 1 0 5.2 0a2.6 2.2 0 1 0 -5.2 0M423 301a1 0.8 0 1 0 2.0 0a1 0.8 0 1 0 -2.0 0"/>
+</svg>
+</header>
+<main>
+<aside>
+<h1>Support</h1>
+<p id="meta">Skyrill for iPhone · iOS 17 or later</p>
+<div class="links"><a id="contact" href="mailto:xiangguoxin520@icloud.com">Email support</a><a id="other" href="./privacy.html">Privacy policy</a></div>
+</aside>
+<article><details><summary>How do I move and look around?</summary><p>Use the circular control to walk. Let go to stop. Drag the scenery to look around. In Settings, adjust walking speed and look speed separately.</p></details><details><summary>How do I get back to a place?</summary><p>Reopen Skyrill to continue where you left off. To go straight to a landmark, open Islands. To return to a spot you photographed, open My views and select the photo.</p></details><details><summary>Where are my photos?</summary><p>Pictures stay in My views on this iPhone. Use Share photo to send a copy without the controls. If a photo won’t save, check available storage in iPhone Settings.</p></details><details><summary>Why is it quiet?</summary><p>Check Sound in Skyrill, Silent Mode, media volume and the current audio output on your iPhone.</p></details><details><summary>What does my purchase include?</summary><p>One purchase covers all three islands. No subscription or in-app purchases. To download again, use the Apple Account that bought Skyrill. Downloading the app again does not restore local photos.</p></details></article>
+<footer><span>Skyrill</span><a href="mailto:xiangguoxin520@icloud.com">xiangguoxin520@icloud.com</a></footer>
+</main>
+<script>
+const languages={"en":{"title":"Support","other":"Privacy policy","language":"Language","contact":"Email support","meta":"Skyrill for iPhone · iOS 17 or later","body":"<details><summary>How do I move and look around?<\/summary><p>Use the circular control to walk. Let go to stop. Drag the scenery to look around. In Settings, adjust walking speed and look speed separately.<\/p><\/details><details><summary>How do I get back to a place?<\/summary><p>Reopen Skyrill to continue where you left off. To go straight to a landmark, open Islands. To return to a spot you photographed, open My views and select the photo.<\/p><\/details><details><summary>Where are my photos?<\/summary><p>Pictures stay in My views on this iPhone. Use Share photo to send a copy without the controls. If a photo won’t save, check available storage in iPhone Settings.<\/p><\/details><details><summary>Why is it quiet?<\/summary><p>Check Sound in Skyrill, Silent Mode, media volume and the current audio output on your iPhone.<\/p><\/details><details><summary>What does my purchase include?<\/summary><p>One purchase covers all three islands. No subscription or in-app purchases. To download again, use the Apple Account that bought Skyrill. Downloading the app again does not restore local photos.<\/p><\/details>"},"zh-Hans":{"title":"使用支持","other":"隐私政策","language":"语言","contact":"邮件联系","meta":"云上行 Skyrill · iOS 17 或更高版本","body":"<details><summary>怎么走动和环顾四周？<\/summary><p>用圆形方向盘移动，松手停下。在风景上滑动可以环顾四周。在「设置」里可分别调整步速和转向灵敏度。<\/p><\/details><details><summary>怎么回到上次的地方？<\/summary><p>重新打开云上行，会从上次停下的地方继续。前往地标可以打开「群岛」。想回到拍过照片的位置，在「我的取景」中选择那张照片。<\/p><\/details><details><summary>拍下的照片在哪里？<\/summary><p>照片保存在这台 iPhone 的「我的取景」中。「分享照片」会送出不带控件的副本。如果无法保存，请在 iPhone 设置中检查可用存储空间。<\/p><\/details><details><summary>听不到声音怎么办？<\/summary><p>检查云上行的「声音」开关、iPhone 静音模式和媒体音量，确认声音是否传到了耳机或其他设备。<\/p><\/details><details><summary>购买后可以使用哪些内容？<\/summary><p>一次购买即可游览三座岛，没有订阅或 App 内购买。重新下载请使用原购买时的 Apple 账户。重新下载 App 不会恢复本地照片。<\/p><\/details>"},"zh-Hant":{"title":"使用支援","other":"隱私權政策","language":"語言","contact":"聯絡客服","meta":"雲上行 Skyrill · iOS 17 或以上版本","body":"<details><summary>如何移動和環顧四周？<\/summary><p>用圓形方向盤移動，放開即可停下。在風景上滑動就能環顧四周。可在「設定」裡分別調整步速和轉向靈敏度。<\/p><\/details><details><summary>如何回到上次的地方？<\/summary><p>重新開啟雲上行，就能從上次停下的地方繼續。前往地標可開啟「群島」。若想回到拍攝地點，在「我的取景」選擇那張照片。<\/p><\/details><details><summary>照片儲存在哪裡？<\/summary><p>照片儲存在這部 iPhone 的「我的取景」中。用「分享照片」傳送的副本不含操作按鈕。若無法儲存，請在 iPhone 設定中確認可用空間。<\/p><\/details><details><summary>聽不到聲音怎麼辦？<\/summary><p>檢查雲上行的「聲音」開關、iPhone 靜音模式及媒體音量，並確認聲音是否傳至耳機或其他裝置。<\/p><\/details><details><summary>購買後可使用哪些內容？<\/summary><p>一次購買即可遊覽三座島，沒有訂閱或 App 內購買。重新下載時，請使用當初購買的 Apple 帳號。重新下載 App 不會還原本機照片。<\/p><\/details>"},"ja":{"title":"サポート","other":"プライバシーポリシー","language":"言語","contact":"メールで問い合わせる","meta":"iPhone版 Skyrill · iOS 17以降","body":"<details><summary>移動や視点の変更は？<\/summary><p>丸いパッドで歩き、指を離すと止まります。景色をドラッグすると周りを見渡せます。「設定」で歩く速さと視点の感度を別々に調整できます。<\/p><\/details><details><summary>前にいた場所に戻るには？<\/summary><p>Skyrill を開き直すと、前回の続きから歩けます。「島々」から目的地を選ぶこともできます。撮影地点に戻るには「私の風景」で写真を選びます。<\/p><\/details><details><summary>写真はどこにありますか？<\/summary><p>この iPhone の「私の風景」に保存されます。「写真を共有」では操作ボタンの写っていない写真を送れます。保存できない場合は iPhone の設定で空き容量をご確認ください。<\/p><\/details><details><summary>音が聞こえないときは？<\/summary><p>Skyrill の「サウンド」と iPhone の消音モード、メディアの音量、音声の出力先をご確認ください。<\/p><\/details><details><summary>購入すると何が使えますか？<\/summary><p>一度の購入で三つの島をすべて楽しめます。サブスクリプションやアプリ内課金はありません。再ダウンロードには購入時の Apple Account をお使いください。再ダウンロードだけでは端末内の写真は復元されません。<\/p><\/details>"},"ko":{"title":"지원","other":"개인정보 처리방침","language":"언어","contact":"이메일 문의","meta":"iPhone용 Skyrill · iOS 17 이상","body":"<details><summary>걷거나 주변을 둘러보려면 어떻게 하나요?<\/summary><p>동그란 방향 패드로 움직이고 손을 떼면 멈춥니다. 풍경을 드래그하면 시선을 돌릴 수 있어요. 설정에서 걷는 속도와 시점 감도를 따로 조절할 수 있습니다.<\/p><\/details><details><summary>지난번에 갔던 곳으로 돌아가려면요?<\/summary><p>Skyrill을 다시 열면 멈췄던 곳에서 이어집니다. ‘섬들’에서 원하는 장소로 바로 이동하거나 ‘내 풍경’에서 사진을 골라 촬영 지점으로 돌아갈 수 있어요.<\/p><\/details><details><summary>사진은 어디에 저장되나요?<\/summary><p>이 iPhone의 ‘내 풍경’에 저장됩니다. ‘사진 공유’로 조작 버튼이 보이지 않는 사진 사본을 보낼 수 있어요. 저장할 수 없다면 iPhone 설정에서 남은 저장 공간을 확인해 주세요.<\/p><\/details><details><summary>소리가 들리지 않아요.<\/summary><p>Skyrill의 ‘소리’ 설정과 iPhone의 무음 모드, 미디어 음량, 오디오 출력 기기를 확인해 주세요.<\/p><\/details><details><summary>구매하면 무엇을 이용할 수 있나요?<\/summary><p>한 번 구매하면 세 섬을 모두 이용할 수 있습니다. 구독이나 앱 내 구입은 없습니다. 구입한 Apple 계정으로 다시 다운로드할 수 있습니다. 앱을 다시 다운로드해도 기기에 저장했던 사진은 복원되지 않습니다.<\/p><\/details>"},"de":{"title":"Hilfe","other":"Datenschutz","language":"Sprache","contact":"E-Mail an den Support","meta":"Skyrill für iPhone · Ab iOS 17","body":"<details><summary>Wie gehe ich und schaue mich um?<\/summary><p>Mit dem runden Steuerfeld gehst du los. Lass es los, um stehen zu bleiben. Ziehe über die Landschaft, um dich umzusehen. In den Einstellungen kannst du Gehtempo und Blickempfindlichkeit getrennt anpassen.<\/p><\/details><details><summary>Wie finde ich einen Ort wieder?<\/summary><p>Wenn du Skyrill erneut öffnest, geht es am letzten Standort weiter. Unter „Inseln“ erreichst du bestimmte Ziele direkt. Wähle in „Meine Ausblicke“ ein Foto, um an den Aufnahmeort zurückzukehren.<\/p><\/details><details><summary>Wo finde ich meine Fotos?<\/summary><p>Die Bilder liegen auf diesem iPhone unter „Meine Ausblicke“. Über „Foto teilen“ versendest du eine Kopie ohne Bedienelemente. Lässt sich ein Foto nicht speichern, prüfe den freien Speicher in den iPhone-Einstellungen.<\/p><\/details><details><summary>Warum höre ich nichts?<\/summary><p>Prüfe „Ton“ in Skyrill sowie Stummmodus, Medienlautstärke und Audioausgabe auf dem iPhone.<\/p><\/details><details><summary>Was ist im Kauf enthalten?<\/summary><p>Ein Kauf schaltet alle drei Inseln frei. Es gibt weder ein Abo noch In-App-Käufe. Verwende für einen erneuten Download den Apple Account des Kaufs. Dadurch werden lokale Fotos nicht wiederhergestellt.<\/p><\/details>"},"fr":{"title":"Assistance","other":"Politique de confidentialité","language":"Langue","contact":"Nous écrire","meta":"Skyrill pour iPhone · iOS 17 ou version ultérieure","body":"<details><summary>Comment marcher et regarder autour de moi ?<\/summary><p>Utilisez la commande circulaire pour marcher. Relâchez-la pour vous arrêter. Faites glisser le doigt sur le paysage pour tourner la tête. Dans Réglages, ajustez séparément la vitesse de marche et la sensibilité de la vue.<\/p><\/details><details><summary>Comment revenir à un endroit ?<\/summary><p>En rouvrant Skyrill, vous reprenez la balade là où vous l’avez laissée. « Îles » permet de rejoindre directement un lieu. Pour retrouver un angle de vue, choisissez la photo dans « Mes paysages ».<\/p><\/details><details><summary>Où sont mes photos ?<\/summary><p>Elles sont conservées dans « Mes paysages » sur cet iPhone. « Partager la photo » envoie une copie sans les commandes. Si l’enregistrement échoue, vérifiez l’espace disponible dans les réglages de l’iPhone.<\/p><\/details><details><summary>Pourquoi n’y a-t-il pas de son ?<\/summary><p>Vérifiez le réglage « Son » de Skyrill ainsi que le mode Silence, le volume multimédia et la sortie audio de l’iPhone.<\/p><\/details><details><summary>Que comprend mon achat ?<\/summary><p>Un seul achat donne accès aux trois îles, sans abonnement ni achat intégré. Pour télécharger à nouveau Skyrill, utilisez le compte Apple de l’achat. Ce téléchargement ne restaure pas les photos locales.<\/p><\/details>"},"es":{"title":"Soporte","other":"Política de privacidad","language":"Idioma","contact":"Escribir al soporte","meta":"Skyrill para iPhone · iOS 17 o posterior","body":"<details><summary>¿Cómo camino y miro a mi alrededor?<\/summary><p>Usa el control circular para caminar y suéltalo para parar. Desliza el dedo por el paisaje para mirar a tu alrededor. En Ajustes puedes cambiar por separado la velocidad al caminar y la sensibilidad de giro.<\/p><\/details><details><summary>¿Cómo vuelvo a un lugar?<\/summary><p>Al abrir Skyrill de nuevo, seguirás donde lo dejaste. Desde «Islas» puedes ir directamente a un lugar destacado. Elige una foto en «Mis vistas» para volver al punto donde la hiciste.<\/p><\/details><details><summary>¿Dónde están mis fotos?<\/summary><p>Las fotos se guardan en «Mis vistas» en este iPhone. «Compartir foto» envía una copia sin los controles. Si no se guarda una foto, comprueba el espacio disponible en los ajustes del iPhone.<\/p><\/details><details><summary>¿Por qué no se oye nada?<\/summary><p>Revisa «Sonido» en Skyrill y comprueba el modo Silencio, el volumen multimedia y la salida de audio del iPhone.<\/p><\/details><details><summary>¿Qué incluye la compra?<\/summary><p>Una sola compra incluye las tres islas. No hay suscripciones ni compras dentro de la app. Para volver a descargarla, usa la cuenta de Apple con la que la compraste. La descarga no restaura las fotos locales.<\/p><\/details>"},"pt-BR":{"title":"Suporte","other":"Política de privacidade","language":"Idioma","contact":"Enviar e-mail","meta":"Skyrill para iPhone · iOS 17 ou posterior","body":"<details><summary>Como andar e olhar ao redor?<\/summary><p>Use o controle circular para andar e solte para parar. Arraste o dedo sobre a paisagem para olhar ao redor. Em Ajustes, mude a velocidade ao andar e a sensibilidade da visão separadamente.<\/p><\/details><details><summary>Como volto a um lugar?<\/summary><p>Ao abrir o Skyrill de novo, você continua de onde parou. A opção “Ilhas” leva você direto aos pontos de interesse. Para voltar a um local que fotografou, escolha a foto em “Minhas vistas”.<\/p><\/details><details><summary>Onde estão minhas fotos?<\/summary><p>As imagens ficam em “Minhas vistas” neste iPhone. “Compartilhar foto” envia uma cópia sem os controles. Se não conseguir salvar uma foto, confira o espaço disponível nos ajustes do iPhone.<\/p><\/details><details><summary>Por que não ouço nada?<\/summary><p>Confira a opção “Som” no Skyrill e verifique o modo silencioso, o volume de mídia e a saída de áudio do iPhone.<\/p><\/details><details><summary>O que a compra inclui?<\/summary><p>Uma única compra inclui as três ilhas, sem assinaturas nem compras no app. Para baixar o Skyrill de novo, use a Conta Apple da compra. Baixar o app novamente não restaura as fotos locais.<\/p><\/details>"}};
+const el=s=>document.querySelector(s);
+const picker=el('#picker');
+function resolve(raw) {
+  const code=(raw||'').toLowerCase().replaceAll('_','-');
+  const name=code.split('-')[0];
+  if(name==='zh'){
+    if(code.includes('-hans'))return 'zh-Hans';
+    return /-(hant|tw|hk|mo)(-|$)/.test(code)?'zh-Hant':'zh-Hans';
+  }
+  if(name==='pt')return 'pt-BR';
+  return Object.hasOwn(languages,name)?name:null;
+}
+function display(lang){
+  const data=languages[lang];
+  document.documentElement.lang=lang;
+  document.title='Skyrill · '+data.title;
+  picker.value=lang;
+  picker.setAttribute('aria-label',data.language);
+  el('h1').textContent=data.title;
+  el('#meta').textContent=data.meta;
+  el('#home').href='./?lang='+lang;
+  el('#contact').textContent=data.contact;
+  el('#other').textContent=data.other;
+  el('#other').href='./privacy.html?lang='+lang;
+  const expanded=[...document.querySelectorAll('details')].map(d=>d.open);
+  el('article').innerHTML=data.body;
+  document.querySelectorAll('details').forEach((d,i)=>d.open=!!expanded[i]);
+}
+display(resolve(new URL(location.href).searchParams.get('lang'))||(navigator.languages||[navigator.language]).map(resolve).find(Boolean)||'en');
+picker.addEventListener('change',()=>{
+  display(picker.value);
+  const url=new URL(location.href);
+  url.searchParams.set('lang',picker.value);
+  if(location.protocol!=='file:')history.replaceState(null,'',url);
+});
+</script>
+</body>
+</html>
